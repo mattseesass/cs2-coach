@@ -90,6 +90,12 @@ In CS2, open **Watch > Your Matches**, download the match, then drag the `.dem` 
 - The project was built to run on your own PC. Review the security and the upload limits before you put it on a public server.
 - The thresholds for the 8 checks are rules of thumb, calibrated on a small number of demos.
 
+## License
+
+[MIT](LICENSE). You can use, change and share the code, also in commercial projects. Keep the copyright notice.
+
+The map images in `web/public/radar/` belong to Valve and are not covered by this license.
+
 ## Credits
 
 Not affiliated with Valve. Counter-Strike 2 and its map images belong to Valve. Aim trainer originally made for [cs2dle.net](https://cs2dle.net). Built with Claude Code.
