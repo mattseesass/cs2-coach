@@ -1,0 +1,7 @@
+demoparser2==0.42.2
+numpy
+pandas
+trimesh
+
+embreex
+

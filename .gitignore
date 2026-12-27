@@ -1,0 +1,24 @@
+# Secrets and personal data: never commit these
+.env
+.env.*
+!.env.example
+*.dem
+*.dem.bz2
+*.dem.gz
+*.db
+*.db-*
+web/data/
+runner/out/
+runner/voice/*
+!runner/voice/.gitkeep
+parser/maps/
+
+# Build and tools
+node_modules/
+.next/
+.venv*/
+__pycache__/
+*.pyc
+*.tsbuildinfo
+next-env.d.ts
+*.log
